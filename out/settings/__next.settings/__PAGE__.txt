@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[52816,["/_next/static/chunks/b90efe0ce9dcb310.js"],"default"]
+3:I[87919,["/_next/static/chunks/c33e64186bf8a25a.js","/_next/static/chunks/199ec297cbcd3072.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"vL9mEEvXgm8il1iGP5uL7","rsc":["$","$1","c",{"children":[["$","div",null,{"children":[["$","$L2",null,{"title":"Settings"}],["$","div",null,{"className":"bg-white p-6 rounded shadow","children":["$","p",null,{"children":"Settings form placeholder"}]}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
